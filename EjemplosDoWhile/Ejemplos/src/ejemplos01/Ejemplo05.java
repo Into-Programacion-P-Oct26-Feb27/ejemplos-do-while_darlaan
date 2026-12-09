@@ -33,3 +33,7 @@ public class Ejemplo05 {
         System.out.printf("%d\n", resultado);
     }
 }
+/*
+El codigo presenta como resultado el numero 64 ya que el contador da = 4 y 
+4 no es menor o igual a 3 por lo tanto no puede seguir y el resultado es 64
+*/

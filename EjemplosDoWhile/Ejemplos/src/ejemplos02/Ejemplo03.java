@@ -21,23 +21,26 @@ public class Ejemplo03 {
         double nota;
         boolean bandera = true;
         int salida;
+        double suma = 0;
         double sumaNotas = 0;
         
         do {
             System.out.println("Ingrese calificaciones");
             nota = entrada.nextDouble();
             
-            
+            sumaNotas = sumaNotas + nota;
+            cadenaFinal = String.format("%s\n%.2f\n", cadenaFinal, nota);
             System.out.println("Ingrese (-111) si desea salir del ciclo ");
             salida = entrada.nextInt();
-
+           
             if (salida == -111) {
                 bandera = false;
             }
 
         } while (bandera); // (bandera==true)
-        
-        
+         cadenaFinal = String.format ("%sSuma: %.2f\n",cadenaFinal, sumaNotas);
+                 
+       
         System.out.printf("Listado de Notas\n%s\n", cadenaFinal);
     }
 }
