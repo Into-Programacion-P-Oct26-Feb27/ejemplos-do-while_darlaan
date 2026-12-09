@@ -44,5 +44,5 @@ public class Ejemplo01 {
 todo lo que ya tiene informe, pero no se esta sumando nada.
 
 2) Si escribo la 32 estoy sumando los valores que se van almacenando en el contador
-en la linea 31, sin estos valores, la suma seria 0.
+en la linea 31, sin estos valores, la suma seria 0.     
 */
