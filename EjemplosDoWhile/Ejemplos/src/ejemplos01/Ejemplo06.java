@@ -26,14 +26,14 @@ public class Ejemplo06 {
     public static void main(String[] args) {
         Scanner entrada = new Scanner(System.in);
         entrada.useLocale(Locale.US);
-        int tabla;
+        int tabla; // 3
         int operacion;
         int contador = 1;
         System.out.println("Ingrese la tabla a generar");
         tabla = entrada.nextInt(); // 2
 
         do {
-            operacion = tabla * contador; // 2*1=2 // 2*2=4
+            operacion = tabla * contador; // 2*1=2 // 2*2=4 
                                    // 2 x 1 = 2
                                    // 2 x 2 = 4
             System.out.printf("%d x %d = %d\n", 
@@ -41,7 +41,7 @@ public class Ejemplo06 {
                     contador, 
                     operacion);
             contador = contador + 1;
-        } while (contador <= 10);
+        } while (contador <= 10);// contador < =5
 
     }
 }

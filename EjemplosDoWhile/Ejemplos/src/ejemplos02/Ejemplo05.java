@@ -46,3 +46,4 @@ public class Ejemplo05 {
         System.out.printf("%d\n", resultado);
     }
 }
+ 
